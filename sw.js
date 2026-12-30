@@ -1,6 +1,6 @@
 // YukkuriFlow Service Worker
 // Bump CACHE_NAME whenever you deploy major updates to index.html
-const CACHE_NAME = 'yukkuri-flow-v2';
+const CACHE_NAME = 'yukkuri-flow-v3';
 const CORE_ASSETS = [
   './',
   './index.html',
